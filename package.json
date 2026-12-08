@@ -1,0 +1,16 @@
+{
+  "name": "bio-stesen-relay",
+  "version": "1.0.0",
+  "description": "Pelayan relay bilik untuk permainan Bio-Stesen",
+  "main": "relay.js",
+  "private": true,
+  "scripts": {
+    "start": "node relay.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
